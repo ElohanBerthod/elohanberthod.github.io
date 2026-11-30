@@ -250,11 +250,12 @@ footer {
     font-weight: bold;
     transition: 0.3s
 }
+.bouton-accueil-contact {
+    margin-top: 10px;
+}
 .bouton-accueil:hover {
     background-color: #444;
     color: white;
     text-decoration: none;
 }
-.bouton-accueil-contact {
-    margin-top: 10px;
-}
+
