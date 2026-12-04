@@ -258,4 +258,252 @@ footer {
     color: white;
     text-decoration: none;
 }
+a.bouton-jeux {
+    position: fixed !important;
+    bottom: 150px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    display: block !important;
+    width: fit-content;
+    margin: 0 !important;
+    padding: 15px 30px;
+
+    background: #111 !important;
+    color: white !important;
+    border: 2px solid #00ff66 !important;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+
+    box-shadow: 0 0 15px #00ff66;
+}
+
+a.bouton-jeux:hover {
+    background: #00ff66 !important;
+    color: black !important;
+}
+.page-jeux {
+    background: #050505;
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header-arcade {
+    background: #101010;
+    border-bottom: 2px solid #00ff66;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px #00ff6644;
+}
+.header-arcade h1 {
+    color: #00ff66;
+    font-size: 35px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #00ff66;
+}
+
+.retour-arcade {
+   background-color:black ;
+    display: inline-block;
+    color: rgb(17, 170, 86);
+    text-decoration: none;
+    border: 1px solid #00ff66;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.retour-arcade:hover {
+    background: #00ff66;
+    color: black;
+}
+
+.contenu-arcade {
+    text-align: center;
+    padding: 30px 15px;
+}
+.text-pixel {
+    color: #00ff66;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+.titre-space {
+    color: #00ff66;
+    font-size: 42px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px #00ff66;
+    margin: 20px 0;
+}
+.description-arcade {
+    color: #bbb;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.cadre-jeu {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 12px;
+    background: #111;
+    border: 2px solid #00ff66;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00ff6644;
+}
+
+.barre-jeu {
+    display: flex;
+    justify-content: space-between;
+    color: #00ff66;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+.cadre-jeu {
+    display:block;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background: black;
+}
+
+.message-arcade {
+    color: #00ff66;
+    letter-spacing: 4px;
+    margin-top: 30px;
+    text-shadow: 0 0 10px #00ff66;
+}
+
+.footer-acarde {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 12px;
+    border-top: 1px solid #222;
+}
+
+/* CORRECTION DE LA STRUCTURE DE LA PAGE */
+
+html {
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+}
+
+/* PARTIE PORTFOLIO */
+
+.hero {
+    width: 100%;
+    max-width: none;
+    min-height: 650px;
+    padding: 100px 20px;
+    background: #F5F5F2;
+    text-align: center;
+}
+.univers-jeu {
+    width: 100%;
+    min-height: 750px;
+    padding: 120px 20px;
+    text-align: center;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        to bottom,
+        #F5F5F2 0%,
+        #b5d8bd 15%,
+        #174d2b 40%,
+        #06130d 75%,
+        #000000 100%
+    );
+
+    color: #39ff75;
+}
+
+.univers-jeu h2 {
+    color: #39ff75;
+    font-size: 35px;
+    text-shadow: 0 0 15px #39ff75;
+}
+
+.univers-jeu p {
+    color: rgb(13, 17, 12);
+    font-size: 40px;
+    margin: 125px;
+}
+
+/* BOUTON DE JEU */
+
+a.bouton-jeux {
+    position: static !important;
+    display: block;
+    width: fit-content;
+    margin: 225px auto 0 !important;
+    transform: none !important;
+
+    padding: 15px 30px;
+    background: #111;
+    color: #39ff75;
+    border: 2px solid #39ff75;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px #39ff75;
+}
+
+a.bouton-jeux:hover {
+    background: #39ff75;
+    color: black;
+}
+.gaming-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    margin: 100px auto 0;
+}
+.gaming-decoration img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    animation: alienFloat 2s ease-in-out infinite;
+}
+/*ALien de Gauche*/
+.gaming-decoration img:first-child {
+transform: rotate(-12deg);
+}
+/*Alien de Droite*/
+.gaming-decoration img:last-child {
+    transform: rotate(12deg);
+    animation-delay: 0.5;
+}
+@keyframes alienFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -15px;
+    }
+}
 
