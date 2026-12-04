@@ -457,7 +457,7 @@ a.bouton-jeux {
     position: static !important;
     display: block;
     width: fit-content;
-    margin: 225px auto 0 !important;
+    margin: 200px auto 0 !important;
     transform: none !important;
 
     padding: 15px 30px;
@@ -506,15 +506,12 @@ transform: rotate(-12deg);
         translate: 0 -15px;
     }
 }
-.univers-jeu h2,
+/* Police Pixelify Sans pour l'univers gaming */
 .univers-jeu p {
-     font-family: 'pixelify Sans', sans-serif;
+    font-family: 'Pixelify Sans', sans-serif;
 }
-.univers-jeu h2 {
-     font-size: 40px;
-     font-weight: 700;
-}
+/* Texte de présentation */
 .univers-jeu p {
-     font-size: 25px;
-     font-weight: 500;
+    font-size: 50px;
+    font-weight: 500;
 }
