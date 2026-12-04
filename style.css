@@ -506,4 +506,15 @@ transform: rotate(-12deg);
         translate: 0 -15px;
     }
 }
-
+.univers-jeu h2,
+.univers-jeu p {
+     font-family: 'pixelify Sans', sans-serif;
+}
+.univers-jeu h2 {
+     font-size: 40px;
+     font-weight: 700;
+}
+.univers-jeu p {
+     font-size: 25px;
+     font-weight: 500;
+}
