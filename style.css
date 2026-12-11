@@ -557,3 +557,64 @@ body.page-apropos {
     line-height: 1.8;
     margin-top: 20px;
 }
+
+/* Section mes projets */
+.mes-projets {
+    max-width: 850px;
+    width: 100%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.mes-projets h3 {
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+/* Carte de chaque projet */
+.projet {
+    background: #f5f5f5;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.projet img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.projet h4 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.projet p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+/* Légendes des compétences */
+.competences {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.competences span {
+    background: #222222;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
